@@ -1,9 +1,0 @@
-import sys
-sys.setrecursionlimit(10 ** 9)
-
-def O(n):
-    if n<10:
-        return 1
-    if n>=10:
-        return (n+3)*O(n-3)
-print((O(247563)//519-477*O(247560))//O(247557))
